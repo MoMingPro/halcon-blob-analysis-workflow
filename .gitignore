@@ -1,0 +1,34 @@
+# Visual Studio build output and local IDE settings
+/BlobAnalysisWorkflowVS/.vs/
+/BlobAnalysisWorkflowVS/x64/
+/BlobAnalysisWorkflowVS/BlobAnalysisWorkflowVS/x64/
+/BlobAnalysisWorkflowVS/BlobAnalysisWorkflowVS/Debug/
+/BlobAnalysisWorkflowVS/BlobAnalysisWorkflowVS/Release/
+/BlobAnalysisWorkflowVS/BlobAnalysisWorkflowVS/BlobAnal.*/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.exe
+*.dll
+*.lib
+*.exp
+*.pch
+*.recipe
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
